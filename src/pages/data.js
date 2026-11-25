@@ -72,8 +72,12 @@ export const initMissingValues2022147 = [
 ];
 export const data2022147 = [
   {
-    id: '2026135',
+    id: '2026136',
     value: [],
+  },
+  {
+    id: '2026135',
+    value: [2, 10, 16, 22, 26, 30],
   },
   {
     id: '2026134',
@@ -2444,8 +2448,12 @@ export const data2022147 = [
 
 export const data2014001 = [
   {
-    id: '2026135',
+    id: '2026136',
     value: [],
+  },
+  {
+    id: '2026135',
+    value: [2, 10, 16, 22, 26, 30],
   },
   {
     id: '2026134',
